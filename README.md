@@ -1,6 +1,6 @@
 # Device-Free Exercise Recognition and Repetition Counting Based on BLE
 
-This repository currently publishes an **offline BLE RSSI exercise classifier**. The latest release is `exclude_Person02_Fly5_20261030_194752`, trained with scikit-learn 1.9.1. It recognizes **Fly, JumpingJack, and Squat**. Standing/Idle detection and repetition counting are **not implemented** in this model release.
+This repository publishes an **offline BLE RSSI exercise classifier** and an **exploratory double-BLE + double-ultrasound four-second LightGBM + MiniROCKET classifier** in [`multisensor_4s/`](multisensor_4s/README.md). The four-sensor model uses a separate input format and environment. Both recognize **Fly, JumpingJack, and Squat**; neither provides validated Standing/Idle detection or repetition counting. The original single-BLE release below is `exclude_Person02_Fly5_20261030_194752`, trained with scikit-learn 1.9.1.
 
 ## Quick start
 

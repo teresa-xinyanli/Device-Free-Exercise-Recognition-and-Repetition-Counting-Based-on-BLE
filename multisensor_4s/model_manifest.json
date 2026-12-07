@@ -1,0 +1,15 @@
+{
+  "path": "exploratory_four_second_pair.joblib",
+  "sha256": "e2f59f179325a3ca3170af24faf4a610ec22fd12a0d171d08eab28dc1ed51770",
+  "classes": ["Fly", "JumpingJack", "Squat"],
+  "channels": ["rx1", "rx2", "us1", "us2"],
+  "window_seconds": 4,
+  "sample_rate_hz": 10,
+  "prediction_stride_seconds": 2,
+  "source_training_windows_sha256": {
+    "1129-multisensor": "7359b35c53ea4d97489cd5820987abe675e2e89caceaa07030b8711c818db4e8",
+    "1202-multisensor": "208e6a658054a8c1c69966f36d7d709dc3bf13ea2d7233dba3addf063b546693",
+    "1205-multisensor": "99c686102afbe600478bdd12ade6503b081023c6c07af6b3b5a86b910373214a"
+  },
+  "status": "exploratory full-data fit; no independent deployment test"
+}
